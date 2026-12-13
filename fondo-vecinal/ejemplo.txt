@@ -1,0 +1,5 @@
+100
+Parque;Norte;60;90
+Bancas;Norte;40;55
+Iluminación;Sur;40;50
+Reciclaje;Sur;55;62

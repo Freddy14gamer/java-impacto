@@ -1,0 +1,5 @@
+Trabajo;LU;08:00;13:00
+Programación;LU;10:00;12:00
+Programación;MA;09:00;11:00
+Redes;MA;10:00;12:00
+Redes;LU;14:00;16:00

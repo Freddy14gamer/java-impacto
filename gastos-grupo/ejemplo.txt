@@ -1,0 +1,3 @@
+Ana;100.00
+Beto;0
+Carla;0

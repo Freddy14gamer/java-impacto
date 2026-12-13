@@ -15,6 +15,9 @@
     <module>energia</module>
     <module>fondo-vecinal</module>
     <module>fusion-offline</module>
+    <module>ia/cita-local</module>
+    <module>ia/aula-bayes</module>
+    <module>ia/racion-forecast</module>
   </modules>
   <properties>
     <maven.compiler.release>27</maven.compiler.release>

@@ -1,8 +1,18 @@
-# Impacto | 10 herramientas de escritorio en Java 27
+# Impacto | 13 proyectos en Java 27
 
-Procesa archivos locales desde un panel Swing o ejecuta cada utilidad por separado. Puedes editar un ejemplo, repetir el cálculo y copiar el resultado. Los proyectos funcionan sin conexión una vez compilados.
+Explora tres proyectos de IA aplicada y diez herramientas de escritorio. Puedes editar un ejemplo, repetir el cálculo y copiar el resultado. Los proyectos funcionan sin conexión una vez compilados.
 
-## Abrir el panel
+## IA aplicada
+
+| Proyecto | Demostración |
+| --- | --- |
+| [Cita Local](ia/cita-local) | Recupera citas y detecta cifras o negaciones que merecen revisión. Incluye API local y evaluación de diez casos. |
+| [Aula Bayes](ia/aula-bayes) | Tutor de SQL con historial H2, interfaz Swing y selección de ejercicios según el dominio estimado. |
+| [Ración](ia/racion-forecast) | Pronostica demanda de un comedor y compara su error con repetir la semana anterior. |
+
+Cada proyecto se puede compilar individualmente desde su propia carpeta. Consulta [la guía de IA](ia) para ejecutar las demostraciones.
+
+## Abrir el panel de diez herramientas
 
 Con Java 27 y Maven 3.9, desde la raíz del repositorio ejecuta lo siguiente.
 
@@ -18,7 +28,7 @@ Selecciona una herramienta, pulsa **Ejecutar**, cambia los valores y vuelve a ej
 | Herramienta | Problema que aborda |
 | --- | --- |
 | [Agua nocturna](agua-nocturna) | Detecta noches con consumo sostenido cuando una vivienda o local debería estar cerrado. |
-| [Despensa FEFO](despensa-fefo) | Sugiere qué lotes de un mismo artículo entregar primero en un comedor comunitario para evitar que los más antiguos queden olvidados.. |
+| [Despensa FEFO](despensa-fefo) | Sugiere qué lotes de un mismo artículo entregar primero en un comedor comunitario para evitar que los más antiguos queden olvidados. |
 | [Lectura de subtítulos](subtitulos) | Revisa archivos SRT de clases o tutoriales antes de publicarlos. |
 | [Verifica tu respaldo](respaldo) | Encuentra documentos que faltan o cambiaron al copiar una carpeta, incluso cuando pesan lo mismo. |
 | [Gastos compartidos](gastos-grupo) | Convierte aportes desiguales de un viaje en transferencias concretas. |
@@ -36,7 +46,7 @@ Prueba **Despensa FEFO**. Un comedor necesita repartir 35 unidades. En el orden 
 
 ## Validación y límites
 
-- `mvn verify` compila los diez módulos y ejecuta sus pruebas JUnit. Cada directorio contiene su propio archivo de ejemplo, README, código y pruebas.
+- `mvn verify` compila los trece módulos y ejecuta sus pruebas JUnit. Cada directorio contiene su propio archivo de ejemplo, README, código y pruebas.
 - `java Panel.java --verify` ejecuta los diez JAR con sus ejemplos sin abrir ventanas.
 - `mvn -pl horario-estudio verify` ejecuta un módulo desde la raíz.
 - `java -jar horario-estudio/target/horario-estudio.jar horario-estudio/ejemplo.txt` muestra el resultado en consola.
@@ -44,6 +54,9 @@ Prueba **Despensa FEFO**. Un comedor necesita repartir 35 unidades. En el orden 
 - La plantilla opcional de integración continua se encuentra en [docs/tests.yml](docs/tests.yml).
 
 ## Otros proyectos del portafolio
+
+- [Trazo ML](https://github.com/Freddy14gamer/trazo-ml) · Clasificación de gestos dibujados y aprendizaje incremental.
+- [Faro Eval](https://github.com/Freddy14gamer/faro-eval) · Auditoría de ejemplos duplicados al medir un clasificador.
 
 - [PrestaLab](https://github.com/Freddy14gamer/presta-lab) · Préstamo de kits con cliente Swing, API REST y PostgreSQL.
 - [Kardex](https://github.com/Freddy14gamer/kardex-stock) · Inventario de almacén, reintentos y ventas concurrentes.

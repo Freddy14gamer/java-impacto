@@ -1,0 +1,10 @@
+BIB-01	ok	préstamo de libros durante 7 días
+BIB-01	revisar	préstamo de libros durante 14 días
+BIB-02	ok	renovación del préstamo de libros
+LAB-01	ok	laboratorio presta equipos 3 horas
+LAB-02	revisar	el laboratorio acepta reservas los domingos
+LAB-02	ok	el laboratorio no acepta reservas los domingos
+COM-01	revisar	comedor atiende desde las 10:00
+-	abstener	reservar vuelo internacional
+-	abstener	3
+LAB-01	ok	sala experimental facilita aparatos por tres horas

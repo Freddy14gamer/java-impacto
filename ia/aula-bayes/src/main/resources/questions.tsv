@@ -1,0 +1,9 @@
+filtros	¿Qué cláusula filtra filas antes de agrupar?	WHERE	HAVING	ORDER BY	0	WHERE se evalúa antes de formar grupos.
+filtros	¿Cómo comprobar si correo carece de valor?	correo = NULL	correo IS NULL	correo <> NULL	1	IS NULL comprueba la ausencia de valor.
+filtros	¿Qué condición incluye los extremos 5 y 9?	x > 5 AND x < 9	x IN (5,9)	x BETWEEN 5 AND 9	2	BETWEEN incluye ambos extremos y los valores intermedios.
+grupos	¿Qué expresión cuenta todas las filas?	SUM(id)	COUNT(*)	MAX(id)	1	COUNT(*) cuenta también filas que contienen nulos.
+grupos	¿Qué cláusula filtra grupos ya agregados?	HAVING	WHERE	DISTINCT	0	HAVING permite comparar resultados de agregaciones.
+grupos	Con precios 10, NULL y 20, ¿cuánto vale AVG(precio)?	10	30	15	2	AVG omite NULL. Divide 30 entre 2.
+uniones	¿Qué unión conserva las filas izquierdas sin pareja?	INNER JOIN	CROSS JOIN	LEFT JOIN	2	LEFT JOIN devuelve nulos en las columnas derechas sin correspondencia.
+uniones	Dos filas a la izquierda y tres a la derecha. ¿Cuántas combina CROSS JOIN?	6	5	3	0	El producto cartesiano genera dos por tres filas.
+uniones	Una fila izquierda tiene dos coincidencias. ¿Cuántas genera INNER JOIN para ella?	1	2	0	1	Cada coincidencia produce una fila.
